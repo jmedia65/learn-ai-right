@@ -1,4 +1,4 @@
 anthropic==1.8.0
 openai==3.19.2
 pydantic==2.11.10
-python-dotenv==1.1.1
+python-dotenv==1.2.4

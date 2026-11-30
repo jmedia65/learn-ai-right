@@ -173,6 +173,10 @@ Build multi-step AI workflows and "agent" systems.
 
 Build one complete AI Learning Coach that combines memory, structured outputs, tools, RAG, streaming, and chaining.
 
+## Related Course
+
+[Inside the Agent](https://insidetheagent.dev/) takes a closer look at LLM agents in ordinary Python: model calls, tool loops, state, failure handling, permissions, and evals. It’s a separate course you can read in the browser without setup or an API key.
+
 ## About
 
 I'm [Max Braglia](https://maxbraglia.com/), an independent operator working across marketing, web development, and applied AI. I build, market, and monetize digital assets and help businesses do the same. I built this course because I wish it existed when I started learning AI development.
